@@ -4,6 +4,12 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
+
+
+}
+
+img{
+        width: 25vw;
 }
 
 body {
@@ -58,4 +64,27 @@ a {
 
 iframe{
     margin-top: 20%;
+}
+
+@media (max-width: 800px){
+
+    main{
+        height: auto;
+        padding: 60% 0%;
+    }
+
+    img{
+        width: 60%;
+    }
+
+    .navegador{
+
+        flex-direction: column;
+
+        a{
+            margin: 0% 5%;
+            text-align: center;
+            justify-content: center;
+        }
+    }
 }
