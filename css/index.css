@@ -70,7 +70,7 @@ iframe{
 
     main{
         height: auto;
-        padding: 60% 0%;
+        padding: 60% 0% 20%;
     }
 
     img{
@@ -82,7 +82,8 @@ iframe{
         flex-direction: column;
 
         a{
-            margin: 0% 5%;
+            font-size: large;
+            margin: 0% 30%;
             text-align: center;
             justify-content: center;
         }
