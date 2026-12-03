@@ -1,4 +1,4 @@
-header{
+header {
     margin: 0;
     display: flex;
     align-items: center;
@@ -13,54 +13,76 @@ h2 {
     text-align: center;
 }
 
-h3{
+h3 {
     margin: 2% 20% 2% 20%;
 
 }
 
-p{
-        margin: auto;
+p {
+    margin: auto;
 }
 
-a{
-    font-family: "Bebas Neue", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: xx-large;
-    text-decoration: none;
-}
 
-figcaption{
+
+figcaption {
     text-align: center;
     margin: 20px;
 }
-.caratula{
+
+.caratula {
     display: flex;
     justify-content: center;
     margin: 6% 0% 8%
 }
 
-.cuadros{
+.cuadros {
     display: flex;
     flex-flow: row wrap;
 
 }
 
-.info{
+.info {
     margin: 2%;
     padding: 2% 5%;
     flex: 1 1 450px;
-    p{
-        margin: 0;
-        text-align: center;
-    }
-    h2{
-        margin: 2%;
-    }
 }
 
-.logoAInicio{
+.info p {
+    margin: 0;
+    text-align: center;
+
+}
+
+.info h2 {
+    margin: 2%;
+}
+
+.logoAInicio {
     border: none;
 
 }
-                                                                                                                  
+
+@media (max-width: 800px) {
+
+    main {
+
+        height: auto;
+        padding: 0%;
+        margin-top: 10vw;
+    }
+
+    .caratula {
+
+        justify-content: center;
+        text-align: center;
+
+        img {
+            width: 60%;
+        }
+
+        figure {
+            margin: 10% 0%;
+        }
+
+    }
+}

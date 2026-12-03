@@ -18,8 +18,12 @@ flex: auto;
 
 a {
     padding: 5px;
-    margin-left: 35px;
     color: #F2F1E4;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: xx-large;
+    text-decoration: none
 }
 
 h1 {
@@ -57,21 +61,13 @@ header {
     align-items: center;
 }
 
-a {
-    font-family: "Bebas Neue", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: xx-large;
-    text-decoration: none;
-}
-
 p {
 
     background-color: #00000080;
     font-size: xx-large;
     font-family: "Smooch Sans", sans-serif;
     font-optical-sizing: auto;
-    font-weight: 600px;
+    font-weight: 600;
     font-style: normal;
     margin: 1vw 20vw 5vw 20vw;
     text-align: left;
@@ -79,6 +75,7 @@ p {
 }
 
 .seleccionado{
+    margin-left: 10%;
     background-color: #0e222e;
     border: 3px solid #228727;
     border-radius: 15px;
@@ -86,7 +83,7 @@ p {
     color: #5B89A6;
 }
 
-.navFijo {
+/* .navFijo {
     position: fixed;
     top: 0;
     left: 0;
@@ -97,9 +94,9 @@ p {
     align-items: center;
     background-color: #1d4259f2;
     z-index: 2;
-}
+} */
 
-.navPags{
+/* .navPags{
     display: flex;
     justify-content: space-between;
     text-align: center;
@@ -115,7 +112,7 @@ p {
     .seleccionado:hover{
             transform: scale(1.0);
         }
-}
+} */
 
 article {
     text-align: center;
@@ -192,13 +189,127 @@ article {
 
 
 
-.vueltaAInicio{
-    a{
+.vueltaAInicio a{
       color: black;  
-    }
-    
 }
 
 .vueltaAInicio:hover{
     transform: scale(1.1);
+}
+
+/* probando */
+
+.navFijo {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.menu {
+    width: 100%;
+    height: fit-content;
+    box-sizing: border-box;
+    background-color: #1d4259f2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu .logoAInicio {
+    width: fit-content;
+    padding: 5px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#menu {
+    display: none;
+}
+
+.menu .logoAInicio label {
+    display: none;
+}
+
+.navPags {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1%;
+}
+
+.pag {
+    min-width: 200px;
+    padding: 10px 18px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5%;
+}
+
+.pag:hover {
+    background: rgb(100, 100, 100, 0.5);
+}
+
+@media (max-width: 800px) {
+
+    .menu {
+        flex-direction: column-reverse;
+    }
+
+    .menu .logoAInicio {
+        width: 100%;
+    }
+
+    .seleccionado{
+        display: none;
+    }
+
+    .menu .logoAInicio label {
+        display: block;
+        cursor: pointer;
+        position: relative;
+        width: 30px;
+        height: 30px;
+    }
+
+    .menu .logoAInicio label::before {
+        position: absolute;
+        content: "menu";
+        font-family: "Material Icons";
+        top: 0;
+        left: 0;
+    }
+
+    .menu .navPags {
+        width: 100%;
+        flex-direction: column;
+        max-height: 0;
+        overflow: hidden;
+        transition: 0.5s ease-in-out;
+    }
+
+    .menu .pag {
+        width: 100%;
+        padding: 15px;
+        border-radius: 0%;
+        border-top: 0.5mm solid rgb(138, 138, 138);
+    }
+
+    #menu:checked ~ .navPags {
+        max-height: 500px;
+    }
+
+    #menu:checked ~ .logoAInicio label::before {
+        content: "close";
+    }
 }
