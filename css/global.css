@@ -36,15 +36,6 @@ h1 {
     text-align: center;
 }
 
-h2 {
-    background-color: #1D4259;
-    border: inset #92acc4;
-    border-radius: 5px;
-    margin: 5%;
-    padding: 2%;
-    text-align: center;
-}
-
 h3 {
     background-color: #5B89A6;
     border: solid #92acc4;
@@ -75,7 +66,6 @@ p {
 }
 
 .seleccionado{
-    margin-left: 10%;
     background-color: #0e222e;
     border: 3px solid #228727;
     border-radius: 15px;
@@ -239,6 +229,7 @@ article {
 }
 
 .navPags {
+    margin-left: 3%;
     width: fit-content;
     display: flex;
     align-items: center;
@@ -260,7 +251,11 @@ article {
     background: rgb(100, 100, 100, 0.5);
 }
 
-@media (max-width: 800px) {
+@media (max-width: 800px) { 
+    
+    #fondoCompleto{
+        background-image: url(../img/Nocturno\ lluvioso\ junto\ al\ Obelisco.png);
+    }
 
     .menu {
         flex-direction: column-reverse;
