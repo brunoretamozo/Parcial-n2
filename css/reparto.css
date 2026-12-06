@@ -138,7 +138,15 @@ p {
     transform: rotateY(180deg);
 }
 
-#desplegar {
+#desplegar, 
+#desplegar2, 
+#desplegar3, 
+#desplegar4,
+#desplegar5, 
+#desplegar6, 
+#desplegar7, 
+#desplegar8, 
+#desplegar9 {
     display: none;
 }
 
@@ -181,8 +189,14 @@ p {
         font-size: x-large;
     }
 
-    #desplegar, #desplegar2, #desplegar3, #desplegar4,
-    #desplegar5, #desplegar6, #desplegar7, #desplegar8, 
+    #desplegar, 
+    #desplegar2, 
+    #desplegar3, 
+    #desplegar4,
+    #desplegar5, 
+    #desplegar6, 
+    #desplegar7, 
+    #desplegar8, 
     #desplegar9 {
         display: none;
     }
