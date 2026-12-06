@@ -218,17 +218,17 @@ p {
         background-color: #1D4259;
     }
 
-    .priTem .listaCT1 .contTit{
+    .priTem .listaCT1 .contTit {
         display: flex;
         flex-direction: row;
         padding: 0%;
 
-        h2{
+        h2 {
             border: none;
         }
     }
 
-    #listaCaps{
+    #listaCaps {
         display: none;
     }
 
@@ -247,10 +247,10 @@ p {
         transition: max-height 0.5s ease-in-out;
     }
 
-    .capitulos p{
+    .capitulos p {
         font-size: large;
     }
- 
+
     #listaCaps:checked~.capitulos {
         max-height: fit-content;
     }
@@ -267,4 +267,26 @@ p {
         font-size: xx-large;
     }
 
+    .caps {
+        border: none;
+        margin: 5%;
+        text-align: center;
+        font-size: medium;
+
+        a {
+            font-family: "Bebas Neue", sans-serif;
+            font-style: normal;
+            font-size: large;
+            text-decoration: none;
+
+            padding: 0px;
+            margin: 0%;
+            color: #F2F1E4;
+        }
+
+        img {
+            width: 90%;
+            border: solid hsl(123, 60%, 33%);
+        }
+    }
 }
