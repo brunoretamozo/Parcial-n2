@@ -69,41 +69,10 @@ p {
     background-color: #0e222e;
     border: 3px solid #228727;
     border-radius: 15px;
+ 
     padding: 2%;
     color: #5B89A6;
 }
-
-/* .navFijo {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #1d4259f2;
-    z-index: 2;
-} */
-
-/* .navPags{
-    display: flex;
-    justify-content: space-between;
-    text-align: center;
-    align-items: baseline;
-    a{
-        flex-shrink: 0;
-    }
-
-    a:hover{
-        transform: scale(1.1);   
-    }
-
-    .seleccionado:hover{
-            transform: scale(1.0);
-        }
-} */
-
 article {
     text-align: center;
 }
@@ -187,14 +156,13 @@ article {
     transform: scale(1.1);
 }
 
-/* probando */
-
 .navFijo {
     width: 100%;
     height: auto;
     display: flex;
     align-items: flex-start;
     justify-content: center;
+    z-index: 10;
 
     position: fixed;
     top: 0;

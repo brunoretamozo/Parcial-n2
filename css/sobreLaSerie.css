@@ -81,6 +81,18 @@ figcaption {
     display: none;
 }
 
+.cajaPadre .contenedor #icono3 {
+    display: none;
+}
+
+.cajaPadre .contenedor #icono4 {
+    display: none;
+}
+
+.cajaPadre .contenedor #icono5 {
+    display: none;
+}
+
 .contenedor {
     height: fit-content;
     box-sizing: border-box;
@@ -140,26 +152,6 @@ figcaption {
         display: flex;
         flex-direction: column;
         align-items: center;
-    }
-
-    #icono {
-        display: none;
-    }
-
-    #icono2 {
-        display: none;
-    }
-
-    #icono3 {
-        display: none;
-    }
-
-    #icono4 {
-        display: none;
-    }
-
-    #icono5 {
-        display: none;
     }
 
     .contTitle {
@@ -224,4 +216,5 @@ figcaption {
     #icono5:checked~.contTitle .icono::before {
         content: "arrow_drop_up";
     }
+    
 }
