@@ -14,6 +14,7 @@ body {
 
 main{
 flex: auto;
+width: 100%;
 }
 
 a {
@@ -25,7 +26,7 @@ a {
     font-size: xx-large;
     text-decoration: none
 }
-
+/* 
 h1 {
     background-color: #1D4259;
     border: inset #92acc4;
@@ -34,7 +35,7 @@ h1 {
     margin: 5% auto;
     padding: 2%;
     text-align: center;
-}
+} */
 
 h3 {
     background-color: #5B89A6;

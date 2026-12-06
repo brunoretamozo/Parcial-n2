@@ -9,49 +9,50 @@ p {
     text-align: left;
 }
 
-h1 {
-    background-color: #1D4259;
-    border: inset hsl(209, 30%, 67%);
-    border-radius: 5px;
-    width: 30%;
+.titulo {
+    height: fit-content;
+    box-sizing: border-box;
+    background-color: #1d4259f2;
+    justify-content: space-between;
+    width: fit-content;
+    padding: 1% 5%;
     margin: 10% auto 0%;
-    padding: 1%;
+    display: flex;
+    flex-direction: column;
     text-align: center;
-}
-
-h2 {
-    background-color: rgb(29, 66, 89);
-    border: inset hsl(209, 30%, 67%);
-    border-radius: 5px;
-    margin: 0% 20%;
-    padding: 0;
-    text-align: center; 
+    border-radius: 15px;
 }
 
 .card {
     background-color: rgba(18, 41, 54, 0.95);
-    margin:5%;
+    margin: 5%;
     padding: 3%;
-    border-radius:40px;
+    border-radius: 40px;
     border: solid #65BCE8;
 
     display: flex;
     flex-flow: row wrap;
     justify-content: space-between;
-    h2{padding: 2% 20%;}
+
+    h2 {
+        padding: 2% 20%;
+    }
 }
 
 .card2 {
     background-color: rgba(18, 41, 54, 0.95);
-    margin:5%;
+    margin: 5%;
     padding: 3%;
-    border-radius:40px;
+    border-radius: 40px;
     border: solid #65BCE8;
 
     display: flex;
     flex-flow: row-reverse wrap;
     justify-content: space-between;
-    h2{padding: 2% 20%;}
+
+    h2 {
+        padding: 2% 20%;
+    }
 }
 
 .tarjPj {
@@ -67,7 +68,8 @@ h2 {
     margin: 8px;
     text-align: center;
     box-sizing: border-box;
-    h2{
+
+    h2 {
         background-color: transparent;
         border: none;
         margin: 0%;
@@ -75,20 +77,22 @@ h2 {
         width: fit-content;
         font-size: 60px;
     }
-    h3{
+
+    h3 {
         background-color: transparent;
         border: none;
-        margin:3% 0% 0%;
+        margin: 3% 0% 0%;
         padding: 0%;
         font-size: 35px;
     }
-    p{
+
+    p {
         margin: 3% 0% 0%;
         background-color: transparent;
     }
 }
 
-.lineaCeleste{
+.lineaCeleste {
     min-width: 40%;
     height: 3px;
     margin-top: 4%;
@@ -132,4 +136,110 @@ h2 {
 
 .card-back {
     transform: rotateY(180deg);
+}
+
+#desplegar {
+    display: none;
+}
+
+@media (max-width: 800px) {
+
+    .contenedor {
+        display: flex;
+        justify-content: center;
+
+        width: 100%;
+    }
+
+    .titulo {
+        margin: 35% 5% 5%;
+        padding: 1% 7%;
+        justify-content: center;
+    }
+
+    .card,
+    .card2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjPj {
+        width: 100%;
+    }
+
+    .descPj {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .descPj .nombrePj {
+        font-size: xx-large;
+    }
+
+    .descPj .nombreActor {
+        font-size: x-large;
+    }
+
+    #desplegar, #desplegar2, #desplegar3, #desplegar4,
+    #desplegar5, #desplegar6, #desplegar7, #desplegar8, 
+    #desplegar9 {
+        display: none;
+    }
+
+    .nombres {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contenido {
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease-in-out;
+    }
+
+    .contenido p{
+        font-size: large;
+    }
+
+    #desplegar:checked~.contenido, 
+    #desplegar2:checked~.contenido, 
+    #desplegar3:checked~.contenido,
+    #desplegar4:checked~.contenido, 
+    #desplegar5:checked~.contenido, 
+    #desplegar6:checked~.contenido,
+    #desplegar7:checked~.contenido, 
+    #desplegar8:checked~.contenido, 
+    #desplegar9:checked~.contenido {
+        max-height: fit-content;
+    }
+
+    .nombres .icono::before {
+        content: "arrow_drop_down";
+        font-family: "Material Icons";
+        font-size: xx-large;
+    }
+
+    #desplegar:checked~.nombres .icono::before, 
+    #desplegar2:checked~.nombres .icono::before, 
+    #desplegar3:checked~.nombres .icono::before,
+    #desplegar4:checked~.nombres .icono::before, 
+    #desplegar5:checked~.nombres .icono::before, 
+    #desplegar6:checked~.nombres .icono::before,
+    #desplegar7:checked~.nombres .icono::before, 
+    #desplegar8:checked~.nombres .icono::before, 
+    #desplegar9:checked~.nombres .icono::before {
+        content: "arrow_drop_up";
+        font-family: "Material Icons";
+        font-size: xx-large;
+    }
+
+    .lineaCeleste {
+        min-width: 100%;
+    }
+
 }
