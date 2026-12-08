@@ -61,32 +61,37 @@ p {
     margin: 1vw 20vw 0vw 20vw;
 }
 
-.priTem {
+.priTem, .segTem {
     margin: 5% 20%;
 }
 
-.priTem .fuenteh1h2 {
+.priTem .fuenteh1h2, .segTem .fuenteh1h2 {
     margin: 0%;
     padding: 2%;
     text-align: center;
     background-color: #1D4259;
 }
 
-.priTem p {
+.priTem p, .segTem p {
     margin: 0%;
     padding: 5% 15%;
 }
 
-.priTem .tit {
+.priTem .tit, .segTem .tit {
     border: solid white;
-    margin-top: 5%;
+    margin-top: 0%;
 }
 
-.priTem .listaCT1 {
+#listaCaps, #listaCaps2{
+    display: none;
+}
+
+.priTem .listaCT1, .segTem .listaCT2 {
+    margin-top: 5%;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     flex-wrap: wrap;
-    padding: 6%;
+    padding: 0%;
     text-align: center;
     justify-content: space-between;
     background-color: rgb(0, 0, 0, 0.5);
@@ -94,17 +99,22 @@ p {
 }
 
 .segTem {
-    margin: 0% 0% 5%;
+    margin-top: 5%;
 }
 
-
+.capitulos{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
 
 .caps {
     border: solid hsl(203, 51%, 23%);
     margin: 2%;
     text-align: center;
     font-size: 40px;
-    width: 230px;
+    width: 25%;
     background-color: rgba(29, 66, 89, 0.5);
 
     a {
@@ -134,7 +144,7 @@ p {
 }
 
 #peli {
-    scroll-margin-top: 80px;
+    scroll-margin-top: 120px;
 }
 
 #temp1 {
@@ -142,7 +152,7 @@ p {
 }
 
 #temp2 {
-    scroll-margin-top: 200px;
+    scroll-margin-top: 120px;
 }
 
 
@@ -185,11 +195,11 @@ p {
         border-radius: 0%;
     }
 
-    .priTem {
+    .priTem, .segTem {
         margin: 5%;
     }
 
-    .priTem .fuenteh1h2 {
+    .priTem .fuenteh1h2, .segTem .fuenteh1h2 {
         margin: 0%;
         padding: 0%;
         text-align: center;
@@ -197,14 +207,14 @@ p {
         border: solid white;
     }
 
-    .priTem p {
+    .priTem p, .segTem p {
         font-size: large;
         margin: 0%;
         padding: 5% 15%;
     }
 
 
-    .priTem .listaCT1 {
+    .priTem .listaCT1, .segTem .listaCT2 {
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
@@ -212,13 +222,18 @@ p {
         padding: 5%;
         text-align: center;
         justify-content: space-between;
-        background-color: rgb(0, 0, 0, 0.5);
         border: solid;
         margin-top: 5%;
         background-color: #1D4259;
     }
 
-    .priTem .listaCT1 .contTit {
+    .priTem .listaCT1 .caps, .segTem .listaCT2 .caps{
+        width: fit-content;
+        padding: 4%;
+        background-color: rgb(0, 0, 0 , 0.5);
+    }
+
+    .priTem .listaCT1 .contTit, .segTem .listaCT2 .contTit {
         display: flex;
         flex-direction: row;
         padding: 0%;
@@ -228,7 +243,7 @@ p {
         }
     }
 
-    #listaCaps {
+    #listaCaps, #listaCaps2 {
         display: none;
     }
 
@@ -251,7 +266,7 @@ p {
         font-size: large;
     }
 
-    #listaCaps:checked~.capitulos {
+    #listaCaps:checked~.capitulos, #listaCaps2:checked~.capitulos {
         max-height: fit-content;
     }
 
@@ -261,7 +276,7 @@ p {
         font-size: xx-large;
     }
 
-    #listaCaps:checked~.contTit .icono::before {
+    #listaCaps:checked~.contTit .icono::before, #listaCaps2:checked~.contTit .icono::before {
         content: "arrow_drop_up";
         font-family: "Material Icons";
         font-size: xx-large;
