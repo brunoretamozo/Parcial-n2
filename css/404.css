@@ -43,3 +43,32 @@ a {
 .logoInicial {
     animation: aparecer 3s ease-out forwards;
 }
+
+@media (max-width: 800px) {
+
+    main {
+        width: 100%;
+        height: auto;
+        padding: 0%;
+        margin-top: 10vw;
+        align-items: center;
+    }
+
+    .logoInicial img{
+        width: 70%;
+    }
+
+    main h1{
+        font-size: xx-large;
+    }
+
+    main p{
+        text-align: center;
+        font-size: larger;
+    }
+
+    .logoInicial a{
+        margin-top: 15%;
+    }
+
+}

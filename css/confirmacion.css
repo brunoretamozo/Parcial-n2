@@ -58,3 +58,19 @@
         padding: 0%;
     }
 }
+
+@media (max-width: 800px) {
+
+    main {
+        width: 100%;
+        height: auto;
+        padding: 0%;
+        margin-top: 10vw;
+        align-items: center;
+    }
+
+    .cajaConf{
+        margin: 37vw 5%;
+    }
+
+}
