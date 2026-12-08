@@ -177,42 +177,18 @@ figcaption {
         transition: max-height 0.5s ease-in-out;
     }
 
-    #icono:checked~.contenido {
-        max-height: fit-content;
-    }
-
-    #icono2:checked~.contenido {
-        max-height: fit-content;
-    }
-
-    #icono3:checked~.contenido {
-        max-height: fit-content;
-    }
-
-    #icono4:checked~.contenido {
-        max-height: fit-content;
-    }
-
+    #icono:checked~.contenido, 
+    #icono2:checked~.contenido, 
+    #icono3:checked~.contenido, 
+    #icono4:checked~.contenido, 
     #icono5:checked~.contenido {
         max-height: fit-content;
     }
 
-    #icono:checked~.contTitle .icono::before {
-        content: "arrow_drop_up";
-    }
-
-    #icono2:checked~.contTitle .icono::before {
-        content: "arrow_drop_up";
-    }
-
-    #icono3:checked~.contTitle .icono::before {
-        content: "arrow_drop_up";
-    }
-
-    #icono4:checked~.contTitle .icono::before {
-        content: "arrow_drop_up";
-    }
-
+    #icono:checked~.contTitle .icono::before, 
+    #icono2:checked~.contTitle .icono::before,
+    #icono3:checked~.contTitle .icono::before, 
+    #icono4:checked~.contTitle .icono::before, 
     #icono5:checked~.contTitle .icono::before {
         content: "arrow_drop_up";
     }
